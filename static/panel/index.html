@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>速记 QuickNote</title>
+<link rel="stylesheet" href="/static/panel/style.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- 头部 -->
+  <header id="header">
+    <div class="header-left">
+      <span id="mode-icon">🔍</span>
+      <input id="search-input" type="text" placeholder="搜索笔记..."
+             autocomplete="off" autofocus>
+    </div>
+    <div class="header-right">
+      <button id="btn-manager" title="管理页面">📋</button>
+      <button id="btn-mode-toggle" title="新建笔记 (⌘N)">✏️</button>
+    </div>
+  </header>
+
+  <!-- 录入模式 -->
+  <section id="compose-area" class="hidden">
+    <textarea id="compose-input" placeholder="写点什么..."
+              rows="4"></textarea>
+    <div id="compose-footer">
+      <div class="compose-tags">
+        <span class="tag-prefix">标签:</span>
+        <input id="tag-input" type="text" placeholder="标签1, 标签2 ..."
+               autocomplete="off">
+      </div>
+      <div class="compose-actions">
+        <span id="image-indicator" class="hidden"></span>
+        <button id="btn-save">保存 Enter</button>
+      </div>
+    </div>
+    <div id="image-preview" class="hidden"></div>
+  </section>
+
+  <!-- 搜索模式 -->
+  <section id="search-area">
+    <div id="tag-filter-bar" class="hidden">
+      <span class="filter-label">标签:</span>
+      <span id="active-tag-filter"></span>
+      <button id="btn-clear-tag" class="btn-sm">✕</button>
+    </div>
+    <div id="results"></div>
+    <div id="empty-state" class="hidden">
+      <p class="empty-icon">📝</p>
+      <p class="empty-text">暂无笔记，⌘N 开始记录</p>
+    </div>
+  </section>
+
+  <!-- 底部状态 -->
+  <footer id="footer">
+    <span id="status-text"></span>
+    <span class="shortcuts">
+      <kbd>⌘N</kbd> 新建 &nbsp;
+      <kbd>Esc</kbd> 关闭 &nbsp;
+      <kbd>⌘V</kbd> 粘贴图片
+    </span>
+  </footer>
+</div>
+
+<!-- 详情弹窗 -->
+<div id="detail-overlay" class="hidden">
+  <div id="detail-card">
+    <div class="detail-hd">
+      <span id="detail-time"></span>
+      <button id="btn-close-detail" class="btn-icon">✕</button>
+    </div>
+    <div id="detail-content"></div>
+    <div id="detail-tags"></div>
+    <div id="detail-images"></div>
+    <div class="detail-ft">
+      <button id="btn-copy-detail">📋 复制</button>
+      <button id="btn-delete-detail" class="btn-danger">🗑 删除</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/panel/app.js"></script>
+</body>
+</html>

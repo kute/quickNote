@@ -1,0 +1,24 @@
+[project]
+name = "quicknote"
+version = "0.1.0"
+description = "速记 QuickNote — macOS 极速笔记，像发说说一样快"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0",
+    "pynput>=1.7",
+    "pywebview>=5.0",
+    "jieba>=0.42",
+    "pillow>=10.0",
+    "pyperclip>=1.8",
+    "flask-cors>=4.0",
+]
+
+[project.scripts]
+quicknote = "quicknote.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]

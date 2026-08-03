@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>速记 QuickNote - 笔记管理</title>
+<link rel="stylesheet" href="/static/manager/style.css">
+</head>
+<body>
+
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">⚡</span>
+      <h1>速记 QuickNote</h1>
+    </div>
+    <div class="topbar-actions">
+      <a href="/panel/" class="btn-outline" title="打开浮动面板">📝 录入</a>
+    </div>
+  </header>
+
+  <div id="layout">
+    <!-- 侧边栏 -->
+    <aside id="sidebar">
+      <!-- 搜索 -->
+      <div class="sidebar-search">
+        <input id="search-box" type="text" placeholder="搜索笔记..." autocomplete="off">
+      </div>
+
+      <!-- 时间范围 -->
+      <div class="sidebar-section">
+        <h3 class="section-title">时间</h3>
+        <ul class="filter-list" id="time-filters">
+          <li data-range="3" class="active">最近 3 天</li>
+          <li data-range="7">最近 7 天</li>
+          <li data-range="30">最近 30 天</li>
+          <li data-range="all">全部</li>
+        </ul>
+      </div>
+
+      <!-- 热门标签 -->
+      <div class="sidebar-section">
+        <h3 class="section-title">标签</h3>
+        <ul class="filter-list" id="tag-filters">
+          <li data-tag="" class="active">全部</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main id="main">
+      <div id="note-list"></div>
+      <div id="load-more" class="hidden">
+        <button id="btn-load-more" class="btn-load">加载更多</button>
+      </div>
+      <div id="empty-hint" class="hidden">
+        <p class="hint-icon">📭</p>
+        <p>没有找到笔记</p>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- 详情弹窗 -->
+<div id="detail-overlay" class="hidden">
+  <div id="detail-card">
+    <div class="detail-header">
+      <span id="detail-time"></span>
+      <button id="btn-close-detail" class="btn-icon">✕</button>
+    </div>
+    <div id="detail-content"></div>
+    <div id="detail-tags"></div>
+    <div id="detail-images"></div>
+    <div class="detail-actions">
+      <button id="btn-copy-detail" class="btn-outline">📋 复制内容</button>
+      <button id="btn-delete-detail" class="btn-danger">🗑 删除</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/manager/app.js"></script>
+</body>
+</html>
