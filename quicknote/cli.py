@@ -30,7 +30,6 @@ def cmd_start(args):
 ║  {shortcut_mgr:>6}  快捷录入        ║
 ║                                  ║
 ║  服务: http://{host}:{port}         ║
-║  按 Ctrl+C 退出                   ║
 ╚══════════════════════════════════╝
 """)
 

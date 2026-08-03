@@ -4,6 +4,8 @@
 
 `⌘9` 弹出列表，`⌘0` 录入笔记，输入完回车即走。纯文本 + 图片，自动标签 + 全文搜索，零摩擦。
 
+![screenshot](screenshots/panel.png)
+
 ---
 
 ## 亮点
@@ -33,7 +35,7 @@
 ```bash
 cd quickNote
 bash install.sh     # 一键安装依赖 + 初始化
-bash start.sh        # 启动服务（终端保持运行）
+bash start.sh        # 后台启动（可关闭终端）
 ```
 
 首次使用需授予 macOS 辅助功能权限：**系统设置 → 隐私与安全性 → 辅助功能 → 勾选终端**
