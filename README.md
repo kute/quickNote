@@ -4,7 +4,11 @@
 
 `⌘9` 弹出列表，`⌘0` 录入笔记，输入完回车即走。纯文本 + 图片，自动标签 + 全文搜索，零摩擦。
 
-![screenshot](screenshots/panel.png)
+![搜索列表面板](screenshots/panel.png)
+
+![快捷录入](screenshots/compose.png)
+
+![管理页面](screenshots/manager.png)
 
 ---
 
